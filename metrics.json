@@ -1,0 +1,34 @@
+{
+    "model_name": "K-Nearest Neighbors Regressor",
+    "best_hyperparameters": {
+        "n_neighbors": 9,
+        "weights": "distance",
+        "p": 1,
+        "metric": "minkowski",
+        "distance_type": "Manhattan (L1)"
+    },
+    "evaluation_metrics": {
+        "MAE": 2762.99,
+        "MSE": 15251452.75,
+        "RMSE": 3905.31,
+        "R2_Score": 0.6423
+    },
+    "dataset_summary": {
+        "total_rows": 986,
+        "total_columns": 11,
+        "train_samples": 788,
+        "test_samples": 198,
+        "features": [
+            "Age",
+            "Diabetes",
+            "BloodPressureProblems",
+            "AnyTransplants",
+            "AnyChronicDiseases",
+            "Height",
+            "Weight",
+            "KnownAllergies",
+            "HistoryOfCancerInFamily",
+            "NumberOfMajorSurgeries"
+        ]
+    }
+}
